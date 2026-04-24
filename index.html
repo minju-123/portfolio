@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="개인 포트폴리오 — 웹 개발자" />
+    <title>Portfolio | 홈</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a href="#top" class="logo" aria-label="홈으로">
+          <span class="logo-text">Do it!</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="메뉴 열기"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <nav class="site-nav" id="siteNav" aria-label="주요 메뉴">
+          <ul class="nav-list">
+            <li><a href="#about">소개</a></li>
+            <li><a href="#projects">프로젝트</a></li>
+            <li><a href="#contact">연락</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Frontend · UI</p>
+          <h1 id="hero-title" class="hero-title">
+            경험을 설계하는<br />
+            <span class="gradient-text">천민주</span>
+          </h1>
+          <p class="hero-lead">
+            접근성과 성능을 고려한 인터페이스를 만듭니다. 브랜드와 사용자 사이를
+            잇는 코드를 작성합니다.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">작업 보기</a>
+            <a href="#contact" class="btn btn-ghost">협업 문의</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="section-inner">
+          <h2 id="about-title" class="section-title">소개</h2>
+          <p class="section-intro">
+            HTML, CSS, JavaScript로 반응형 웹을 구현하고, 디자인 시스템과
+            컴포넌트 기반 구조에 관심이 많습니다.
+          </p>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects" aria-labelledby="projects-title">
+        <div class="section-inner">
+          <h2 id="projects-title" class="section-title">프로젝트</h2>
+          <p class="section-intro">
+            최근에 진행한 작업 일부입니다. 카드를 클릭하면 상세로 이동하는 형태로
+            확장할 수 있습니다.
+          </p>
+          <ul class="project-grid">
+            <li>
+              <article class="project-card" data-reveal>
+                <div class="project-card-thumb" style="--thumb: #3b82f6">
+                  <span class="project-card-icon" aria-hidden="true">◇</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">대시보드 UI</h3>
+                  <p class="project-card-desc">
+                    차트와 테이블을 한 화면에 배치한 관리자 대시보드. 다크 모드
+                    지원.
+                  </p>
+                  <ul class="project-card-tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JS</li>
+                  </ul>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="project-card" data-reveal>
+                <div class="project-card-thumb" style="--thumb: #8b5cf6">
+                  <span class="project-card-icon" aria-hidden="true">◆</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">이커머스 랜딩</h3>
+                  <p class="project-card-desc">
+                    제품 하이라이트와 스토리텔링에 초점을 둔 단일 페이지
+                    프로모션 사이트.
+                  </p>
+                  <ul class="project-card-tags">
+                    <li>반응형</li>
+                    <li>애니메이션</li>
+                  </ul>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="project-card" data-reveal>
+                <div class="project-card-thumb" style="--thumb: #14b8a6">
+                  <span class="project-card-icon" aria-hidden="true">○</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">위키 / 문서 허브</h3>
+                  <p class="project-card-desc">
+                    검색과 목차 내비게이션으로 문서를 빠르게 찾을 수 있는 정적
+                    사이트.
+                  </p>
+                  <ul class="project-card-tags">
+                    <li>접근성</li>
+                    <li>SEO</li>
+                  </ul>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="section-inner contact-layout">
+          <div class="contact-copy">
+            <h2 id="contact-title" class="section-title">연락</h2>
+            <p class="section-intro">
+              프로젝트 제안이나 협업 문의를 남겨 주세요. 영업일 기준 1~2일 안에
+              답변드리겠습니다.
+            </p>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">이름</label>
+              <input type="text" id="name" name="name" autocomplete="name" required />
+              <p class="field-error" id="nameError" role="alert" hidden></p>
+            </div>
+            <div class="form-row">
+              <label for="email">이메일</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+              <p class="field-error" id="emailError" role="alert" hidden></p>
+            </div>
+            <div class="form-row">
+              <label for="message">메시지</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <p class="field-error" id="messageError" role="alert" hidden></p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">보내기</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p class="footer-copy">© <span id="year"></span> Portfolio. All rights reserved.</p>
+        <a href="#top" class="footer-top">맨 위로</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
